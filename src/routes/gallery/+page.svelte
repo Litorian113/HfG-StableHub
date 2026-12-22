@@ -1,7 +1,7 @@
 <script>
-  import MinimalSidebar from "$lib/components/uicomponents/SidePanel/MinimalSidebar.svelte";
-  import NavigationBar from "$lib/components/NavigationBar.svelte";
-  import { favorites } from '$lib/stores/favorites';
+  import MinimalSidebar from "#lib/components/uicomponents/SidePanel/MinimalSidebar.svelte";
+  import NavigationBar from "#lib/components/NavigationBar.svelte";
+  import { favorites } from '#lib/stores/favorites.js';
   
   // Zustand für das angezeigte Prompt
   let displayPrompt = null;

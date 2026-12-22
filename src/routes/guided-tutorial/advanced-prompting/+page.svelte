@@ -14,7 +14,7 @@
       prompt: "cartoon style, anime, 3d render, painting, drawing, sketch, illustration, low detail face"
     }
   ];
-  import TutorialNavigation from "$lib/components/TutorialNavigation.svelte";
+  import TutorialNavigation from "#lib/components/TutorialNavigation.svelte";
 </script>
 
 <svelte:head>

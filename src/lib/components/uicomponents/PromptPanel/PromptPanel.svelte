@@ -1,9 +1,9 @@
 <script lang="ts">
   import { createEventDispatcher } from 'svelte';
-  import TokenizedPromptArea from '$lib/components/uicomponents/PromptPanel/PromptPanel-SubComponents/TokenizedPromptArea.svelte';
-  import GenerateButton from '$lib/components/uicomponents/PromptPanel/PromptPanel-SubComponents/GenerateButton.svelte';
-  import CopilotButton from '$lib/components/uicomponents/PromptPanel/PromptPanel-SubComponents/CopilotButton.svelte';
-  import Tooltip from '$lib/components/uicomponents/Tooltip.svelte'; // Importiere die neue Komponente
+  import TokenizedPromptArea from '#lib/components/uicomponents/PromptPanel/PromptPanel-SubComponents/TokenizedPromptArea.svelte';
+  import GenerateButton from '#lib/components/uicomponents/PromptPanel/PromptPanel-SubComponents/GenerateButton.svelte';
+  import CopilotButton from '#lib/components/uicomponents/PromptPanel/PromptPanel-SubComponents/CopilotButton.svelte';
+  import Tooltip from '#lib/components/uicomponents/Tooltip.svelte'; // Importiere die neue Komponente
 
   // --- Props ---
   export let promptValue: string = "";

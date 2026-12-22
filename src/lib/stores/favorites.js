@@ -1,5 +1,5 @@
 import { writable } from 'svelte/store';
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 
 // Funktion zum Laden der gespeicherten Favoriten aus dem Local Storage
 const loadFavorites = () => {

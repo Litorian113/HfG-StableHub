@@ -1,12 +1,12 @@
 <script>
-  import MinimalSidebar from "$lib/components/uicomponents/SidePanel/MinimalSidebar.svelte";
-  import NavigationBar from "$lib/components/NavigationBar.svelte";
-  import PromptResultCard from "$lib/components/PromptResultCard.svelte";
+  import MinimalSidebar from "#lib/components/uicomponents/SidePanel/MinimalSidebar.svelte";
+  import NavigationBar from "#lib/components/NavigationBar.svelte";
+  import PromptResultCard from "#lib/components/PromptResultCard.svelte";
   import { onMount, onDestroy } from "svelte";
-  import PromptPanel from '$lib/components/uicomponents/PromptPanel/PromptPanel.svelte';
-  import StyleCopilot from "$lib/components/StyleCopilot.svelte"; 
-  import { generatedImages } from "$lib/stores/generatedImages.js"; // Import des Stores
-  import { assets } from '$app/paths';
+  import PromptPanel from '#lib/components/uicomponents/PromptPanel/PromptPanel.svelte';
+  import StyleCopilot from "#lib/components/StyleCopilot.svelte"; 
+  import { generatedImages } from "#lib/stores/generatedImages.js"; // Import des Stores
+  import { asset } from '$app/paths';
   
   // Parameter für die API
   let prompt = "combine these images";
@@ -459,8 +459,8 @@
         bind:promptValue={prompt}
         generateLabel="Generate"
         generateLoadingLabel="Generating..."
-        generateIconSrc="{assets}/icon/rightIcon.svg"
-        generateFallbackIconSrc="{assets}/icon/rightIcon.svg"
+        generateIconSrc={asset('icon/rightIcon.svg')}
+        generateFallbackIconSrc={asset('icon/rightIcon.svg')}
         generateLoading={loading}
         generateDisabled={loading || !image1 || !image2} 
         on:generate={combineImages}

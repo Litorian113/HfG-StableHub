@@ -16,7 +16,7 @@
     { name: "AND with Weighting", example: "a house:1.2 AND a castle:0.8", description: "Controlled mix with dominance" }
   ];
   // Import TutorialNavigation if it's used (it seems to be missing in the provided script but present in the HTML)
-  import TutorialNavigation from "$lib/components/TutorialNavigation.svelte";
+  import TutorialNavigation from "#lib/components/TutorialNavigation.svelte";
 </script>
 
 <svelte:head>

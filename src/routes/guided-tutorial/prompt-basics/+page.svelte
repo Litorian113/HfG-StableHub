@@ -1,5 +1,5 @@
 <script lang="ts">
-  import TutorialNavigation from "$lib/components/TutorialNavigation.svelte";
+  import TutorialNavigation from "#lib/components/TutorialNavigation.svelte";
   
   // Interfaces and Types
   interface ExamplePrompts {

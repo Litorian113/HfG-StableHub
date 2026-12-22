@@ -1,8 +1,8 @@
 <script lang="ts">
-  import MinimalSidebar from "$lib/components/uicomponents/SidePanel/MinimalSidebar.svelte";
-  import ImageCard from "$lib/components/ImageCard.svelte";
-  import TutorialHighlightCard from "$lib/components/uicomponents/TutorialHighlightCard.svelte";
-  import { base, assets } from '$app/paths';
+  import MinimalSidebar from "#lib/components/uicomponents/SidePanel/MinimalSidebar.svelte";
+  import ImageCard from "#lib/components/ImageCard.svelte";
+  import TutorialHighlightCard from "#lib/components/uicomponents/TutorialHighlightCard.svelte";
+  import { asset, resolve } from '$app/paths';
 </script>
 
 <svelte:head>
@@ -20,20 +20,20 @@
       <ImageCard 
         title="Text To Image" 
         description="Schreibe ein Prompt, erhalte in Sekunden ein maßgeschneidertes Bild."
-        href="{base}/text-to-image" 
-        imageUrl="{assets}/cards/card1.jpg" 
+        href={resolve('text-to-image')} 
+        imageUrl={asset('cards/card1.jpg')} 
       />
       <ImageCard 
         title="Image To Image" 
         description="Lade ein Bild hoch und sieh zu, wie es in neue Stile oder Varianten verwandelt wird."
-        href="{base}/image-to-image" 
-        imageUrl="{assets}/cards/card2.jpg" 
+        href={resolve('image-to-image')} 
+        imageUrl={asset('cards/card2.jpg')} 
       />
       <ImageCard 
         title="ControlNet" 
         description="Nutze Skizzen oder Posen als Leitfaden, um präzise Bilder mit voller kreativer Kontrolle zu erzeugen."
-        href="{base}/control-net" 
-        imageUrl="{assets}/cards/card3.jpg" 
+        href={resolve('control-net')} 
+        imageUrl={asset('cards/card3.jpg')} 
       />
     </div>
     
@@ -41,7 +41,7 @@
     <section class="tutorials-teaser">
       <div class="teaser-header">
         <h2>Neu hier? Start mit unseren Tutorials</h2>
-        <a href="{base}/guided-tutorial" class="view-all-link">Alle Tutorials ansehen</a>
+        <a href={resolve('guided-tutorial')} class="view-all-link">Alle Tutorials ansehen</a>
       </div>
       
       <div class="tutorial-highlights">
@@ -49,7 +49,7 @@
           icon="🚀"
           title="Schnelleinstieg"
           description="Lerne die Grundlagen von Stable Diffusion in nur 10 Minuten"
-          href="{base}/guided-tutorial/stable-diffusion-intro"
+          href={resolve('guided-tutorial/stable-diffusion-intro')}
           linkText="Jetzt starten"
         />
 
@@ -57,7 +57,7 @@
           icon="💡"
           title="Prompt-Power"
           description="Mit besseren Prompts zu besseren Ergebnissen"
-          href="{base}/guided-tutorial/prompt-basics"
+          href={resolve('guided-tutorial/prompt-basics')}
           linkText="Tipps entdecken"
         />
 
@@ -65,7 +65,7 @@
           icon="🔧"
           title="Für Fortgeschrittene"
           description="Parameter, Stile und fortgeschrittene Techniken"
-          href="{base}/guided-tutorial/core-parameters"
+          href={resolve('guided-tutorial/core-parameters')}
           linkText="Vertiefen"
         />
       </div>
