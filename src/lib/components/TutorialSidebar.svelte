@@ -1,7 +1,9 @@
 <script>
-  import { page } from '$app/stores';
+  import { page as pageState } from '$app/state';
+  import { toStore } from 'svelte/store';
 
   // Current route for highlighting
+  const page = toStore(() => ({ url: pageState.url }));
   $: currentPath = $page.url.pathname;
 
   // Tutorial topics in categories

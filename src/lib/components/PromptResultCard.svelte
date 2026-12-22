@@ -1,8 +1,8 @@
 <script>
   //MrNoLook
-  import { favorites } from '$lib/stores/favorites';
-  import { styles } from "$lib/config/styles.js";
-  import { assets } from '$app/paths';
+  import { favorites } from '#lib/stores/favorites.js';
+  import { styles } from "#lib/config/styles.js";
+  import { asset } from '$app/paths';
   
   export let prompt = "";
   export let imageUrls = [];
@@ -43,7 +43,7 @@
 
 <div class="prompt-result-card">
   <div class="card-header">
-    <img src="{assets}/icon/icon.svg" alt="AI Hub Icon" class="ai-icon" />
+    <img src={asset('icon/icon.svg')} alt="AI Hub Icon" class="ai-icon" />
     <h3 class="prompt-text">{prompt}</h3>
   </div>
   

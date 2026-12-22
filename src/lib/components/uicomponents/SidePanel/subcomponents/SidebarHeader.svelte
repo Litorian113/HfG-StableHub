@@ -1,10 +1,10 @@
 <script>
-  import { base, assets } from '$app/paths';
+  import { asset, resolve } from '$app/paths';
 </script>
 
 <div class="sidebar-header">
-  <a href="{base}/" class="logo">
-    <img src="{assets}/icon/icon.svg" alt="HfG Ai-Hub Logo" width="24" height="24" />
+  <a href={resolve('/')} class="logo">
+    <img src={asset('icon/icon.svg')} alt="HfG Ai-Hub Logo" width="24" height="24" />
     <span>HfG Ai-Hub</span>
   </a>
 </div>

@@ -13,7 +13,7 @@
     { name: "DPM++ 2M Karras", description: "Highly detailed, good for photorealistic images", startwert: "25-30 Steps" },
     { name: "DDIM", description: "Very stable, good for inpainting", startwert: "30-40 Steps" }
   ];
-  import TutorialNavigation from "$lib/components/TutorialNavigation.svelte";
+  import TutorialNavigation from "#lib/components/TutorialNavigation.svelte";
 </script>
 
 <svelte:head>

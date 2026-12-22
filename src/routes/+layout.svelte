@@ -1,8 +1,9 @@
 <script>
   import { onMount } from 'svelte';
-  import { generatedImages } from '$lib/stores/generatedImages.js';
-  import { navigating } from '$app/stores';
-  import { assets } from '$app/paths';
+  import { generatedImages } from '#lib/stores/generatedImages.js';
+  import { navigating as navigatingState } from '$app/state';
+  import { toStore } from 'svelte/store';
+  import { asset } from '$app/paths';
   
   // Fix Typen beim ersten Laden und bei jedem Routing-Wechsel
   onMount(() => {
@@ -11,6 +12,7 @@
   });
   
   // Bei Navigation zwischen Routen Typen korrigieren
+  const navigating = toStore(() => (navigatingState.to ? { to: navigatingState.to } : null));
   $: if ($navigating) {
     console.log("[Layout] Navigation erkannt:", $navigating.to?.route?.id);
     // Verzögert ausführen, damit es nach der Navigation passiert
@@ -22,7 +24,7 @@
 
 <svelte:head>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/svg+xml" href="{assets}/icon/icon.svg">
+  <link rel="icon" type="image/svg+xml" href={asset('icon/icon.svg')}>
 </svelte:head>
 
 <slot></slot>

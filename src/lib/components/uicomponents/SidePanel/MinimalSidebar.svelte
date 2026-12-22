@@ -1,5 +1,6 @@
 <script lang="ts">
-  import { page } from '$app/stores';
+  import { page as pageState } from '$app/state';
+  import { toStore } from 'svelte/store';
   // Annahme: SidebarHeader.svelte und NavigationSection.svelte befinden sich 
   // weiterhin in einem Unterordner 'subcomponents' relativ zu dieser Datei.
   import SidebarHeader from './subcomponents/SidebarHeader.svelte';
@@ -15,6 +16,7 @@
   type ActiveCheckFunction = (itemPath: string, currentPath: string) => boolean;
 
   // Aktuelle Route für Hervorhebung
+  const page = toStore(() => ({ url: pageState.url }));
   $: currentPath = $page.url.pathname;
   
   // Navigation für die Modi (Routenpfade bleiben unverändert)

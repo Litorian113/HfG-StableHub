@@ -1,6 +1,6 @@
 <script lang="ts">
-  import TutorialNavigation from "$lib/components/TutorialNavigation.svelte";
-  import { assets } from '$app/paths';
+  import TutorialNavigation from "#lib/components/TutorialNavigation.svelte";
+  import { asset } from '$app/paths';
 
   // Define TypeScript Interfaces
   interface StyleParameter {
@@ -78,7 +78,7 @@
         <div class="platform-card">
           <h3>A1111 Prompt Snippets</h3>
           <div class="platform-image">
-            <img src="{assets}/tutorial/a111.jpg" alt="A1111 Webui Styles Panel" />
+            <img src={asset('tutorial/a111.jpg')} alt="A1111 Webui Styles Panel" />
           </div>
           <div class="steps-list">
             <h4>How to create styles:</h4>
